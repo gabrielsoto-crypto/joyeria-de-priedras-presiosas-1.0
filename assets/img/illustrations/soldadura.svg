@@ -1,0 +1,51 @@
+<svg viewBox="0 0 700 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyS" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF3E4"/>
+      <stop offset="100%" stop-color="#EFDBB8"/>
+    </linearGradient>
+    <radialGradient id="sparkGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD79A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFD79A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="700" height="500" fill="url(#skyS)"/>
+  <rect x="0" y="430" width="700" height="70" fill="#E7D3AC"/>
+
+  <!-- workbench -->
+  <rect x="140" y="360" width="300" height="18" rx="2" fill="#8F5A22"/>
+  <rect x="160" y="378" width="14" height="52" fill="#6B5D48"/>
+  <rect x="400" y="378" width="14" height="52" fill="#6B5D48"/>
+
+  <!-- metal piece on bench -->
+  <rect x="220" y="330" width="160" height="30" rx="2" fill="#C98A44" stroke="#8F5A22" stroke-width="3"/>
+  <line x1="300" y1="330" x2="300" y2="360" stroke="#5A3E18" stroke-width="3"/>
+
+  <!-- spark glow -->
+  <circle cx="300" cy="335" r="60" fill="url(#sparkGlow)"/>
+
+  <!-- welder silhouette -->
+  <g fill="#33291C">
+    <!-- body -->
+    <path d="M320 420 Q315 340 350 300 Q380 280 410 300 Q430 330 420 380 L430 430 Z"/>
+    <!-- arm holding torch -->
+    <path d="M355 320 Q320 330 300 340 L305 355 Q335 345 365 335 Z"/>
+    <!-- helmet -->
+    <path d="M345 260 Q345 230 380 228 Q412 230 410 265 Q405 290 375 292 Q350 288 345 260 Z"/>
+    <rect x="352" y="255" width="46" height="16" rx="3" fill="#BE7530"/>
+  </g>
+  <!-- torch -->
+  <rect x="290" y="335" width="26" height="8" rx="2" fill="#5A3E18" transform="rotate(-18 290 335)"/>
+
+  <!-- sparks -->
+  <g stroke="#BE7530" stroke-width="3" stroke-linecap="round">
+    <line x1="300" y1="335" x2="270" y2="310"/>
+    <line x1="300" y1="335" x2="260" y2="335"/>
+    <line x1="300" y1="335" x2="270" y2="365"/>
+    <line x1="300" y1="335" x2="300" y2="300"/>
+    <line x1="300" y1="335" x2="330" y2="300"/>
+  </g>
+  <circle cx="270" cy="310" r="3" fill="#E3A25C"/>
+  <circle cx="258" cy="335" r="2.5" fill="#E3A25C"/>
+  <circle cx="268" cy="366" r="2.5" fill="#E3A25C"/>
+</svg>

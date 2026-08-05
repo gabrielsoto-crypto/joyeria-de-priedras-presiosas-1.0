@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metalurgia Andina S.A.C. — Estructuras y Soluciones Metalúrgicas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ TOP UTILITY BAR ============ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="inst">Instituto de Educación Superior Tecnológico Público José Pardo — Carrera de Metalurgia</div>
+    <div class="share-row" aria-label="Compartir sitio">
+      <span>Compartir</span>
+      <a class="share-btn" href="mailto:?subject=Metalurgia%20Andina%20S.A.C.&body=Te%20comparto%20el%20sitio%20de%20Metalurgia%20Andina%20S.A.C." title="Compartir por correo">
+        <svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2.4V17h16V7.4l-8 5.6-8-5.6zm.8-.4L12 12l7.2-5H4.8z"/></svg>
+      </a>
+      <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener" title="Compartir en Facebook">
+        <svg viewBox="0 0 24 24"><path d="M13.5 22v-8.5H16l.5-3.3h-3V8.1c0-1 .3-1.6 1.7-1.6H16.6V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.6H7.6v3.3h2.5V22h3.4z"/></svg>
+      </a>
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Metalurgia%20Andina%20S.A.C." target="_blank" rel="noopener" title="Compartir en X / Twitter">
+        <svg viewBox="0 0 24 24"><path d="M18.9 3H22l-7.2 8.2L23 21h-6.6l-5.2-6.4L5 21H1.9l7.7-8.8L1 3h6.7l4.7 5.9L18.9 3zm-1.1 16h1.7L7.3 5H5.5l12.3 14z"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-head">
+  <div class="wrap head-flex">
+    <div class="logo-box"><img src="assets/img/logo.png" alt="Instituto José Pardo — Instituto de Educación Superior Tecnológico Público"></div>
+    <div>
+      <h1 class="brand-name">METALURGIA <em style="color:var(--accent);font-style:normal;">ANDINA</em> S.A.C.</h1>
+      <div class="brand-sub">Fabricación, diseño y mantenimiento de estructuras metálicas — Arequipa, Perú</div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ NAV ============ -->
+<nav class="site-nav">
+  <div class="wrap nav-flex">
+    <ul class="nav-list" id="navList">
+      <li><button class="nav-btn active" data-page="inicio">Página Principal</button></li>
+      <li><button class="nav-btn" data-page="productos">Nuestros Productos</button></li>
+      <li><button class="nav-btn" data-page="servicios">Nuestros Servicios</button></li>
+      <li>
+        <button class="nav-btn" data-page="organizacion">Nuestra Organización
+          <svg class="chev" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+        <div class="submenu">
+          <button data-page="organizacion" data-sub="doc-fundacion"><span class="num">01</span> Documentos de Fundación y Gestión</button>
+          <button data-page="organizacion" data-sub="mof"><span class="num">02</span> Manual de Organización y Funciones</button>
+          <button data-page="organizacion" data-sub="rof"><span class="num">03</span> Reglamento de Organización y Funciones</button>
+          <button data-page="organizacion" data-sub="plan"><span class="num">04</span> Plan Estratégico</button>
+          <button data-page="organizacion" data-sub="proceso"><span class="num">05</span> Cuadro de Procesos Productivos</button>
+        </div>
+      </li>
+      <li><button class="nav-btn" data-page="convenios">Convenios y Alianzas</button></li>
+      <li><button class="nav-btn" data-page="contactos">Contactos</button></li>
+    </ul>
+    <button class="burger" id="burgerBtn" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ INICIO ============ -->
+<section class="page active hero" id="page-inicio">
+  <div class="hero-inner">
+    <div class="eyebrow">Proyecto empresarial · Unidad didáctica de Organización y Construcción de Empresas</div>
+    <h1>SOLUCIONES METALÚRGICAS<br>DE ALTA <em>PRECISIÓN</em></h1>
+    <p class="lede">Diseñamos, fabricamos e instalamos estructuras y piezas metálicas para minería, construcción e industria, con materiales certificados y estándares técnicos exigentes.</p>
+    <div class="hero-ctas">
+      <button class="btn primary" data-goto="productos">Ver productos</button>
+      <button class="btn" data-goto="servicios">Ver servicios</button>
+      <button class="btn" data-goto="contactos">Contáctanos</button>
+    </div>
+  </div>
+
+  <div class="pillars">
+    <div class="pillar"><div class="num">MISIÓN</div><h4>Calidad confiable</h4><p>Soluciones metalúrgicas de alta calidad que satisfacen las necesidades del cliente con productos confiables y servicio eficiente.</p></div>
+    <div class="pillar"><div class="num">VISIÓN</div><h4>Liderazgo regional</h4><p>Ser una empresa líder y reconocida en Arequipa y el sur del Perú por la calidad de sus productos y la excelencia en el servicio.</p></div>
+    <div class="pillar"><div class="num">INNOVACIÓN</div><h4>Mejora continua</h4><p>Incorporamos nuevas técnicas de fabricación y mejoramos continuamente los procesos productivos.</p></div>
+    <div class="pillar"><div class="num">AMBIENTE</div><h4>Producción sostenible</h4><p>Promovemos el reciclaje de materiales, reducimos residuos y fomentamos prácticas sostenibles.</p></div>
+  </div>
+
+  <!-- ======= PARALLAX SECTION (GSAP + ScrollTrigger) ======= -->
+  <div class="parallax-section">
+    <h2 style="font-size:22px;border-left:3px solid var(--accent);padding-left:14px;">Nuestro trabajo en imágenes</h2>
+    <div class="sub" style="color:var(--text-faint);font-size:13.5px;padding-left:17px;margin-bottom:6px;">Desplázate para ver el efecto de profundidad</div>
+    <div class="parallax-grid">
+      <div class="parallax-item">
+        <img class="parallax-img" src="assets/img/illustrations/fabricacion.svg" alt="Fabricación de estructuras metálicas">
+        <div class="pi-caption">Fabricación de estructuras</div>
+      </div>
+      <div class="parallax-item">
+        <img class="parallax-img" src="assets/img/illustrations/soldadura.svg" alt="Soldadura industrial especializada">
+        <div class="pi-caption">Soldadura industrial</div>
+      </div>
+      <div class="parallax-item">
+        <img class="parallax-img" src="assets/img/illustrations/calidad.svg" alt="Control de calidad">
+        <div class="pi-caption">Control de calidad</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <h2>Explora el sitio</h2>
+    <div class="sub">Navega por la información institucional de Metalurgia Andina S.A.C.</div>
+    <div class="explore-grid">
+      <div class="explore-card" data-goto="productos"><div class="num">01</div><h3>Nuestros Productos</h3><p>Estructuras, piezas y soluciones metálicas fabricadas a medida.</p></div>
+      <div class="explore-card" data-goto="servicios"><div class="num">02</div><h3>Nuestros Servicios</h3><p>Diseño, soldadura, mantenimiento, instalación y asesoría técnica.</p></div>
+      <div class="explore-card" data-goto="organizacion"><div class="num">03</div><h3>Nuestra Organización</h3><p>Documentos de fundación, MOF, ROF, plan estratégico y procesos.</p></div>
+      <div class="explore-card" data-goto="convenios"><div class="num">04</div><h3>Convenios y Alianzas</h3><p>Relaciones estratégicas con proveedores, instituciones y entidades.</p></div>
+      <div class="explore-card" data-goto="contactos"><div class="num">05</div><h3>Contactos</h3><p>Directorio de proveedores, entidades financieras y organismos aliados.</p></div>
+    </div>
+  </div>
+
+  
+  <div class="hazard thin"></div>
+  <div class="module-footer">
+    <div class="mf-row">
+      <div class="mf-brand">
+        <div class="mini-logo"><img src="assets/img/logo.png" alt="Logo Instituto José Pardo"></div>
+        <div class="txt"><b>Instituto de Educación Superior Tecnológico Público José Pardo</b><br>Metalurgia Andina S.A.C. — Proyecto formativo, Carrera de Metalurgia</div>
+      </div>
+      <div class="mf-actions">
+        <div class="share-row"><span>Compartir</span>
+          <a class="share-btn" href="mailto:?subject=Metalurgia%20Andina%20S.A.C." title="Compartir por correo"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2.4V17h16V7.4l-8 5.6-8-5.6zm.8-.4L12 12l7.2-5H4.8z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener" title="Compartir en Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.5H16l.5-3.3h-3V8.1c0-1 .3-1.6 1.7-1.6H16.6V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.6H7.6v3.3h2.5V22h3.4z"/></svg></a>
+          <a class="share-btn" href="https://twitter.com/intent/tweet?text=Metalurgia%20Andina%20S.A.C." target="_blank" rel="noopener" title="Compartir en X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 3H22l-7.2 8.2L23 21h-6.6l-5.2-6.4L5 21H1.9l7.7-8.8L1 3h6.7l4.7 5.9L18.9 3zm-1.1 16h1.7L7.3 5H5.5l12.3 14z"/></svg></a>
+        </div>
+        <button class="back-top" data-goto="inicio">Volver al inicio ↑</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============ PRODUCTOS ============ -->
+<section class="page" id="page-productos">
+  <div class="eyebrow">Módulo 01</div>
+  <h1 class="page-title">Nuestros Productos</h1>
+
+  <div class="module-banner">
+    <div>
+      <p class="lede" style="font-size:15.5px;">Fabricación en acero estructural, certificada y a medida, para minería, construcción, industria y clientes particulares.</p>
+    </div>
+    <div class="mb-img"><img src="assets/img/illustrations/fabricacion.svg" alt="Estructuras metálicas Metalurgia Andina"></div>
+  </div>
+
+  <div class="doc-text">
+    <p>La empresa METALURGIA ANDINA S.A.C. se dedicará a la fabricación, diseño, comercialización e instalación de productos metalúrgicos de alta calidad, orientados principalmente a los sectores de minería, construcción, industria y clientes particulares. Todos los productos serán elaborados utilizando acero estructural, planchas, perfiles, tubos y otros materiales certificados, garantizando resistencia, seguridad y durabilidad de acuerdo con las normas técnicas vigentes.</p>
+
+    <h3>Estructuras metálicas</h3>
+    <p>Dentro de la principal línea de productos se ofrecerán estructuras metálicas para almacenes, naves industriales, techos, cobertizos, puentes peatonales, plataformas, escaleras metálicas y soportes estructurales. Cada estructura será diseñada de acuerdo con los requerimientos del cliente, considerando cálculos técnicos, resistencia mecánica y altos estándares de calidad para asegurar un desempeño óptimo.</p>
+
+    <h3>Carpintería metálica</h3>
+    <p>La empresa también fabricará puertas metálicas, portones, rejas, cercos perimétricos, ventanas metálicas, barandas, pasamanos y escaleras, disponibles en diferentes diseños y acabados. Estos productos estarán dirigidos tanto al sector residencial como comercial e industrial, ofreciendo soluciones seguras, funcionales y con una excelente presentación estética.</p>
+
+    <h3>Piezas metálicas personalizadas</h3>
+    <p>Otra importante línea de productos estará conformada por la fabricación de piezas metálicas personalizadas, tales como soportes industriales, bases para maquinaria, tolvas, tanques, ductos, estructuras para equipos y componentes metálicos elaborados según planos o especificaciones técnicas proporcionadas por el cliente.</p>
+
+    <h3>Soldadura industrial</h3>
+    <p>Además, METALURGIA ANDINA S.A.C. brindará servicios especializados de soldadura industrial, utilizando procesos como soldadura por arco eléctrico (SMAW), MIG/MAG y TIG, aplicados en trabajos de fabricación, montaje, reparación y mantenimiento de estructuras metálicas, equipos industriales y componentes mecánicos.</p>
+
+    <h3>Mantenimiento industrial</h3>
+    <p>Con el propósito de ampliar su oferta de servicios, la empresa desarrollará actividades de mantenimiento industrial, incluyendo reparación de estructuras metálicas, reforzamiento de elementos estructurales, cambio de piezas deterioradas, mantenimiento preventivo y correctivo, limpieza industrial y aplicación de recubrimientos anticorrosivos para prolongar la vida útil de los equipos e instalaciones.</p>
+
+    <h3>Diseño personalizado</h3>
+    <p>Como parte de su propuesta de valor, la empresa ofrecerá un servicio de diseño personalizado, permitiendo que cada cliente participe en el desarrollo de su proyecto. Se elaborarán planos, modelos y propuestas técnicas adaptadas a sus necesidades, garantizando soluciones eficientes y productos totalmente personalizados.</p>
+
+    <h3>Control de calidad</h3>
+    <p>Asimismo, todos los productos fabricados pasarán por un estricto control de calidad, verificando dimensiones, resistencia de las soldaduras, acabados superficiales y cumplimiento de las especificaciones técnicas antes de su entrega. Esto permitirá garantizar productos confiables y seguros para cada proyecto.</p>
+
+    <h3>Servicios complementarios</h3>
+    <p>La empresa también brindará servicios complementarios como instalación de estructuras metálicas, transporte de productos terminados, asesoría técnica, mantenimiento preventivo y correctivo, inspecciones técnicas y servicio postventa, asegurando una atención integral y un acompañamiento permanente a sus clientes.</p>
+
+    <p>Finalmente, todos los productos serán entregados con la documentación correspondiente, incluyendo planos cuando corresponda, especificaciones técnicas y recomendaciones de uso y mantenimiento. De esta manera, METALURGIA ANDINA S.A.C. no solo ofrecerá productos metalúrgicos de alta calidad, sino también soluciones integrales que garanticen seguridad, eficiencia, satisfacción del cliente y una sólida reputación dentro del sector metalúrgico peruano.</p>
+  </div>
+
+  <div class="table-wrap">
+    <table class="cuadro">
+      <caption>Cuadro — Líneas de productos</caption>
+      <thead><tr><th class="col-narrow">Línea de producto</th><th>Ejemplos</th></tr></thead>
+      <tbody>
+        <tr><td>Estructuras metálicas industriales</td><td>Almacenes, naves industriales, techos, cobertizos, puentes peatonales, plataformas, escaleras y soportes estructurales</td></tr>
+        <tr><td>Carpintería metálica</td><td>Puertas, portones, rejas, cercos perimétricos, ventanas, barandas y pasamanos</td></tr>
+        <tr><td>Piezas personalizadas</td><td>Soportes industriales, bases para maquinaria, tolvas, tanques y ductos</td></tr>
+        <tr><td>Soldadura industrial</td><td>Procesos SMAW, MIG/MAG y TIG</td></tr>
+        <tr><td>Mantenimiento industrial</td><td>Reparación, reforzamiento, limpieza y recubrimientos anticorrosivos</td></tr>
+        <tr><td>Diseño personalizado</td><td>Planos, modelos y propuestas técnicas a medida</td></tr>
+        <tr><td>Control de calidad</td><td>Verificación de dimensiones, resistencia de soldaduras y acabados</td></tr>
+        <tr><td>Servicios complementarios</td><td>Instalación, transporte, asesoría técnica y servicio postventa</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  
+  <div class="hazard thin"></div>
+  <div class="module-footer">
+    <div class="mf-row">
+      <div class="mf-brand">
+        <div class="mini-logo"><img src="assets/img/logo.png" alt="Logo Instituto José Pardo"></div>
+        <div class="txt"><b>Instituto de Educación Superior Tecnológico Público José Pardo</b><br>Metalurgia Andina S.A.C. — Proyecto formativo, Carrera de Metalurgia</div>
+      </div>
+      <div class="mf-actions">
+        <div class="share-row"><span>Compartir</span>
+          <a class="share-btn" href="mailto:?subject=Metalurgia%20Andina%20S.A.C." title="Compartir por correo"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2.4V17h16V7.4l-8 5.6-8-5.6zm.8-.4L12 12l7.2-5H4.8z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener" title="Compartir en Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.5H16l.5-3.3h-3V8.1c0-1 .3-1.6 1.7-1.6H16.6V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.6H7.6v3.3h2.5V22h3.4z"/></svg></a>
+          <a class="share-btn" href="https://twitter.com/intent/tweet?text=Metalurgia%20Andina%20S.A.C." target="_blank" rel="noopener" title="Compartir en X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 3H22l-7.2 8.2L23 21h-6.6l-5.2-6.4L5 21H1.9l7.7-8.8L1 3h6.7l4.7 5.9L18.9 3zm-1.1 16h1.7L7.3 5H5.5l12.3 14z"/></svg></a>
+        </div>
+        <button class="back-top" data-goto="inicio">Volver al inicio ↑</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<section class="page" id="page-servicios">
+  <div class="eyebrow">Módulo 02</div>
+  <h1 class="page-title">Nuestros Servicios</h1>
+
+  <div class="module-banner">
+    <div>
+      <p class="lede" style="font-size:15.5px;">Soluciones integrales desde el diseño hasta la postventa, con personal calificado y cumplimiento de normas técnicas.</p>
+    </div>
+    <div class="mb-img"><img src="assets/img/illustrations/soldadura.svg" alt="Soldadura industrial Metalurgia Andina"></div>
+  </div>
+
+  <div class="doc-text">
+    <p>La empresa METALURGIA ANDINA S.A.C. tiene como propósito ofrecer un servicio integral que vaya más allá de la fabricación de productos metálicos, brindando a sus clientes soluciones seguras, eficientes y de alta calidad para los sectores de construcción, minería e industria. Cada uno de los servicios está orientado a satisfacer las necesidades de los clientes mediante el uso de tecnología, personal calificado y el cumplimiento de normas técnicas y de seguridad.</p>
+
+    <h3>Diseño y fabricación de estructuras personalizadas</h3>
+    <p>Uno de los principales servicios que ofrece la empresa es el diseño y fabricación de estructuras metálicas personalizadas. Los clientes podrán solicitar proyectos elaborados de acuerdo con sus requerimientos, incluyendo almacenes, naves industriales, techos metálicos, plataformas, escaleras, puentes peatonales, cobertizos, cercos y otras estructuras. Cada proyecto será diseñado considerando cálculos estructurales, resistencia de los materiales y las especificaciones técnicas necesarias para garantizar seguridad y durabilidad.</p>
+
+    <h3>Soldadura industrial especializada</h3>
+    <p>La empresa también brinda servicios especializados de soldadura industrial, utilizando procesos como soldadura por arco eléctrico (SMAW), MIG/MAG y TIG, adecuados para la fabricación, ensamblaje y reparación de estructuras metálicas, maquinaria y equipos industriales. Todos los trabajos serán ejecutados por personal calificado, asegurando uniones resistentes y acabados de alta calidad.</p>
+
+    <h3>Mantenimiento preventivo y correctivo</h3>
+    <p>Con el objetivo de garantizar el correcto funcionamiento de las instalaciones industriales, METALURGIA ANDINA S.A.C. ofrecerá servicios de mantenimiento preventivo y correctivo, que incluyen reparación de estructuras metálicas, cambio de componentes deteriorados, reforzamiento estructural, mantenimiento de maquinaria, limpieza industrial y aplicación de recubrimientos anticorrosivos para prolongar la vida útil de los equipos.</p>
+
+    <h3>Fabricación de piezas a medida</h3>
+    <p>Otro servicio importante será la fabricación de piezas metálicas a medida, elaboradas según planos, muestras o especificaciones proporcionadas por el cliente. Entre ellas se incluyen soportes, bases para maquinaria, tolvas, ductos, tanques, bastidores, estructuras especiales y diversos componentes utilizados en procesos industriales y mineros.</p>
+
+    <h3>Instalación y montaje</h3>
+    <p>Asimismo, la empresa ofrecerá un servicio de instalación y montaje de estructuras metálicas, garantizando que cada proyecto sea ejecutado de forma segura, eficiente y conforme a las normas técnicas vigentes. Este servicio incluirá supervisión técnica durante todo el proceso de instalación y pruebas finales antes de la entrega al cliente.</p>
+
+    <h3>Asesoría técnica especializada</h3>
+    <p>Con el propósito de brindar un servicio más completo, la empresa proporcionará asesoría técnica especializada, orientando a los clientes en la selección de materiales, diseño de estructuras, procesos de fabricación y alternativas que permitan optimizar costos sin afectar la calidad ni la seguridad de los proyectos.</p>
+
+    <h3>Control de calidad</h3>
+    <p>La empresa también contará con un estricto control de calidad, realizando inspecciones durante cada etapa del proceso productivo para verificar dimensiones, resistencia de las soldaduras, acabados superficiales y cumplimiento de las especificaciones técnicas. Esto permitirá entregar productos confiables y con altos estándares de calidad.</p>
+
+    <h3>Atención presencial y virtual</h3>
+    <p>Con el fin de facilitar la atención a sus clientes, METALURGIA ANDINA S.A.C. ofrecerá atención presencial en sus instalaciones y asesoría virtual mediante teléfono, correo electrónico y plataformas digitales. Los clientes podrán solicitar información, cotizaciones, seguimiento de proyectos y asistencia técnica de manera rápida y eficiente.</p>
+
+    <h3>Transporte, entrega y postventa</h3>
+    <p>Finalmente, la empresa brindará un servicio de transporte, entrega e instalación de los productos fabricados, además de atención postventa para resolver consultas, realizar inspecciones posteriores, ejecutar mantenimientos programados y atender cualquier requerimiento relacionado con los trabajos realizados, fortaleciendo la confianza y fidelización de los clientes.</p>
+
+    <p>Mediante estos servicios, METALURGIA ANDINA S.A.C. busca diferenciarse dentro del sector metalúrgico ofreciendo soluciones integrales, productos de alta calidad, atención personalizada, innovación tecnológica y un firme compromiso con la seguridad, la eficiencia y la satisfacción de sus clientes.</p>
+  </div>
+
+  <div class="table-wrap">
+    <table class="cuadro">
+      <caption>Cuadro — Servicios ofrecidos</caption>
+      <thead><tr><th class="col-narrow">Servicio</th><th>Descripción</th></tr></thead>
+      <tbody>
+        <tr><td>Diseño y fabricación a medida</td><td>Estructuras elaboradas según los requerimientos del cliente</td></tr>
+        <tr><td>Soldadura industrial</td><td>Procesos SMAW, MIG/MAG y TIG con personal calificado</td></tr>
+        <tr><td>Mantenimiento</td><td>Preventivo y correctivo de estructuras y maquinaria</td></tr>
+        <tr><td>Piezas a medida</td><td>Soportes, bases, tolvas, tanques y ductos según planos</td></tr>
+        <tr><td>Instalación y montaje</td><td>Con supervisión técnica y pruebas finales</td></tr>
+        <tr><td>Asesoría técnica</td><td>Selección de materiales y optimización de procesos</td></tr>
+        <tr><td>Control de calidad</td><td>Inspecciones en cada etapa del proceso productivo</td></tr>
+        <tr><td>Atención presencial y virtual</td><td>Teléfono, correo electrónico y plataformas digitales</td></tr>
+        <tr><td>Transporte y postventa</td><td>Entrega, instalación, inspección y seguimiento</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  
+  <div class="hazard thin"></div>
+  <div class="module-footer">
+    <div class="mf-row">
+      <div class="mf-brand">
+        <div class="mini-logo"><img src="assets/img/logo.png" alt="Logo Instituto José Pardo"></div>
+        <div class="txt"><b>Instituto de Educación Superior Tecnológico Público José Pardo</b><br>Metalurgia Andina S.A.C. — Proyecto formativo, Carrera de Metalurgia</div>
+      </div>
+      <div class="mf-actions">
+        <div class="share-row"><span>Compartir</span>
+          <a class="share-btn" href="mailto:?subject=Metalurgia%20Andina%20S.A.C." title="Compartir por correo"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2.4V17h16V7.4l-8 5.6-8-5.6zm.8-.4L12 12l7.2-5H4.8z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener" title="Compartir en Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.5H16l.5-3.3h-3V8.1c0-1 .3-1.6 1.7-1.6H16.6V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.6H7.6v3.3h2.5V22h3.4z"/></svg></a>
+          <a class="share-btn" href="https://twitter.com/intent/tweet?text=Metalurgia%20Andina%20S.A.C." target="_blank" rel="noopener" title="Compartir en X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 3H22l-7.2 8.2L23 21h-6.6l-5.2-6.4L5 21H1.9l7.7-8.8L1 3h6.7l4.7 5.9L18.9 3zm-1.1 16h1.7L7.3 5H5.5l12.3 14z"/></svg></a>
+        </div>
+        <button class="back-top" data-goto="inicio">Volver al inicio ↑</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============ ORGANIZACION ============ -->
+<section class="page" id="page-organizacion">
+  <div class="eyebrow">Módulo 03</div>
+  <h1 class="page-title">Nuestra Organización</h1>
+
+  <div class="module-banner">
+    <div>
+      <p class="lede" style="font-size:15.5px;">Estructura, funciones y estrategia claramente definidas para el buen funcionamiento de la empresa.</p>
+    </div>
+    <div class="mb-img"><img src="assets/img/illustrations/organizacion.svg" alt="Organización Metalurgia Andina"></div>
+  </div>
+
+  <div class="subtabs">
+    <button class="subtab-btn active" data-sub="doc-fundacion"><span class="n">01</span> Fundación y Gestión</button>
+    <button class="subtab-btn" data-sub="mof"><span class="n">02</span> MOF</button>
+    <button class="subtab-btn" data-sub="rof"><span class="n">03</span> ROF</button>
+    <button class="subtab-btn" data-sub="plan"><span class="n">04</span> Plan Estratégico</button>
+    <button class="subtab-btn" data-sub="proceso"><span class="n">05</span> Procesos Productivos</button>
+  </div>
+
+  <!-- 01 Documentos de Fundación y Gestión -->
+  <div class="subpage active" id="sub-doc-fundacion">
+    <div class="doc-text">
+      <h3 style="margin-top:0;">Introducción</h3>
+      <p>Toda empresa dedicada a la fabricación de estructuras metálicas y a la prestación de servicios metalúrgicos requiere contar con documentos que respalden su creación, organización y funcionamiento. Estos documentos permiten establecer la identidad legal de la empresa, definir su estructura organizacional, regular sus actividades internas y garantizar el cumplimiento de las normas comerciales, tributarias, laborales y de seguridad industrial. Asimismo, facilitan la toma de decisiones, mejoran la gestión administrativa y fortalecen la confianza de clientes, proveedores e inversionistas. A continuación, se presentan los principales documentos de fundación y gestión que debe poseer METALURGIA ANDINA S.A.C.</p>
+
+      <h3>Documentos de fundación</h3>
+      <ol>
+        <li><b>Minuta de constitución.</b> Documento inicial mediante el cual los socios manifiestan su voluntad de constituir la empresa. Contiene la razón social, el capital aportado, el domicilio fiscal en Arequipa, el objeto social, la participación de los socios y la forma de administración.</li>
+        <li><b>Escritura pública.</b> Documento elaborado por un notario público que formaliza la constitución de la empresa y le otorga validez legal para su inscripción en los Registros Públicos.</li>
+        <li><b>Inscripción en Registros Públicos (SUNARP).</b> Permite que la empresa adquiera personalidad jurídica y pueda desarrollar legalmente sus actividades dentro del sector metalúrgico.</li>
+        <li><b>Registro Único de Contribuyentes (RUC).</b> Documento emitido por la SUNAT que identifica a la empresa como contribuyente y le permite emitir comprobantes de pago, declarar impuestos y realizar operaciones comerciales.</li>
+        <li><b>Licencia de funcionamiento.</b> Autorización otorgada por la municipalidad correspondiente para desarrollar las actividades de fabricación de estructuras metálicas y servicios industriales en el establecimiento de la empresa.</li>
+        <li><b>Registro de marca.</b> Permite proteger legalmente el nombre METALURGIA ANDINA S.A.C., su logotipo y demás elementos distintivos frente a terceros.</li>
+      </ol>
+
+      <h3>Documentos de gestión</h3>
+      <ol>
+        <li><b>Estatuto de la empresa.</b> Establece las normas internas de la empresa, los derechos y obligaciones de los socios, la forma de administración y la toma de decisiones.</li>
+        <li><b>Organigrama.</b> Representa gráficamente la estructura organizacional de la empresa, indicando las áreas de Gerencia, Administración, Producción, Ventas y Seguridad y Calidad.</li>
+        <li><b>Manual de Organización y Funciones (MOF).</b> Describe las funciones, responsabilidades, competencias y requisitos de cada puesto de trabajo dentro de la empresa.</li>
+        <li><b>Reglamento Interno de Trabajo (RIT).</b> Contiene las normas relacionadas con horarios, disciplina, permisos, obligaciones, derechos de los trabajadores y medidas disciplinarias.</li>
+        <li><b>Reglamento de Organización y Funciones (ROF).</b> Define la estructura organizacional de la empresa y las funciones específicas de cada área y cargo.</li>
+        <li><b>Plan Estratégico.</b> Establece la misión, visión, objetivos, metas y estrategias para el crecimiento y posicionamiento de la empresa en el mercado metalúrgico.</li>
+        <li><b>Plan Operativo Anual (POA).</b> Detalla las actividades que se desarrollarán durante el año, los responsables, recursos necesarios, cronograma e indicadores de cumplimiento.</li>
+        <li><b>Manual de Procedimientos (MAPRO).</b> Describe paso a paso los procesos relacionados con la compra de materiales, recepción de insumos, corte, soldadura, ensamblaje, acabado, control de calidad y entrega del producto.</li>
+        <li><b>Políticas de calidad.</b> Establecen los estándares que debe cumplir la empresa para garantizar la calidad de las estructuras metálicas, la satisfacción del cliente y la mejora continua.</li>
+        <li><b>Código de ética.</b> Documento que promueve valores como la honestidad, responsabilidad, respeto, trabajo en equipo, transparencia y compromiso con los clientes y la sociedad.</li>
+        <li><b>Inventario general.</b> Registra detalladamente las materias primas, herramientas, maquinaria, equipos, productos terminados y demás activos de la empresa.</li>
+        <li><b>Plan de Seguridad y Salud en el Trabajo.</b> Contiene las medidas preventivas para proteger la integridad de los trabajadores durante las actividades de corte, soldadura, manipulación de maquinaria, montaje y demás procesos metalúrgicos, cumpliendo con la normativa vigente.</li>
+      </ol>
+
+      <h3>Conclusión</h3>
+      <p>Los documentos de fundación y gestión constituyen la base legal, administrativa y organizacional de METALURGIA ANDINA S.A.C. Estos documentos permiten formalizar la creación de la empresa, organizar adecuadamente sus procesos internos, definir las responsabilidades de cada área y garantizar el cumplimiento de la legislación peruana. Asimismo, contribuyen a mejorar la eficiencia operativa, fortalecer la confianza de clientes y proveedores, promover la seguridad de los trabajadores y asegurar el crecimiento sostenible de la empresa dentro del sector metalúrgico.</p>
+    </div>
+
+    <div class="refs">
+      <div class="lbl">Referencias</div>
+      <ul>
+        <li>Congreso de la República del Perú. (1997). Ley N.º 26887 - Ley General de Sociedades.</li>
+        <li>Superintendencia Nacional de los Registros Públicos (SUNARP). (2024). Inscripción de Personas Jurídicas.</li>
+        <li>Superintendencia Nacional de Aduanas y de Administración Tributaria (SUNAT). (2024). Registro Único de Contribuyentes (RUC).</li>
+        <li>Instituto Nacional de Calidad (INACAL). (2024). Normas Técnicas Peruanas para el sector metalmecánico.</li>
+        <li>Ministerio de Trabajo y Promoción del Empleo (MTPE). (2024). Normativa sobre Reglamento Interno de Trabajo y Seguridad y Salud en el Trabajo.</li>
+        <li>Municipalidad Provincial de Arequipa. (2024). Licencia de Funcionamiento para establecimientos industriales.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 02 MOF -->
+  <div class="subpage" id="sub-mof">
+    <div class="doc-text">
+      <h3 style="margin-top:0;">¿Qué es el Manual de Organización y Funciones (MOF)?</h3>
+      <p>El Manual de Organización y Funciones (MOF) es un documento administrativo que establece la estructura organizacional de la empresa y define las funciones, responsabilidades, autoridad y perfil de cada cargo. Su finalidad es organizar el trabajo, evitar la duplicidad de funciones y asegurar que cada colaborador conozca claramente cuáles son sus responsabilidades.</p>
+
+      <h3>Objetivos del MOF</h3>
+      <ul>
+        <li>Definir las funciones de cada puesto de trabajo</li>
+        <li>Establecer responsabilidades y niveles de autoridad</li>
+        <li>Mejorar la coordinación entre las diferentes áreas</li>
+        <li>Incrementar la productividad y eficiencia de la empresa</li>
+        <li>Facilitar la capacitación y evaluación del personal</li>
+        <li>Contribuir al cumplimiento de los objetivos empresariales</li>
+      </ul>
+    </div>
+
+    <h3 style="font-size:16px;color:var(--accent-2);margin:32px 0 6px;letter-spacing:0.03em;">Estructura organizacional</h3>
+    <div class="orgchart">
+      <div class="node top">Gerente General</div>
+      <div class="stem"></div>
+      <div class="branch-row">
+        <div class="branch"><div class="node">Administración</div></div>
+        <div class="branch"><div class="node">Producción</div></div>
+        <div class="branch"><div class="node">Ventas</div></div>
+        <div class="branch"><div class="node">Seguridad y Calidad</div></div>
+      </div>
+    </div>
+    <p style="max-width:600px;text-align:center;margin:0 auto 10px;font-size:13.5px;color:var(--text-faint);">Cada área cumple una función específica para garantizar el buen funcionamiento de METALURGIA ANDINA.</p>
+
+    <h3 style="font-size:16px;color:var(--accent-2);margin:32px 0 14px;letter-spacing:0.03em;">Manual de funciones por área</h3>
+    <div class="accordion" id="acc-mof">
+      <div class="acc-item open">
+        <button class="acc-head"><span>Gerente General</span><span class="plus">+</span></button>
+        <div class="acc-body"><div class="acc-body-inner">
+          <div class="lbl">Objetivo del cargo</div><p>Dirigir, planificar y supervisar todas las actividades de la empresa.</p>
+          <div class="lbl">Funciones</div><ul><li>Establecer objetivos y estrategias</li><li>Tomar decisiones administrativas y financieras</li><li>Representar legalmente a la empresa</li><li>Supervisar todas las áreas</li><li>Aprobar presupuestos y proyectos</li><li>Evaluar el desempeño de la empresa</li></ul>
+          <div class="lbl">Perfil</div><p>Profesional en Ingeniería Industrial, Administración o carreras afines. Liderazgo, capacidad de negociación y toma de decisiones.</p>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span>Área Administrativa y Financiera</span><span class="plus">+</span></button>
+        <div class="acc-body"><div class="acc-body-inner">
+          <div class="lbl">Objetivo del cargo</div><p>Administrar los recursos económicos y documentarios de la empresa.</p>
+          <div class="lbl">Funciones</div><ul><li>Elaborar presupuestos</li><li>Controlar ingresos y egresos</li><li>Gestionar compras de materiales</li><li>Registrar operaciones financieras</li><li>Coordinar pagos a proveedores</li><li>Llevar el archivo administrativo</li></ul>
+          <div class="lbl">Perfil</div><p>Técnico o profesional en Administración o Contabilidad.</p>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span>Área de Producción</span><span class="plus">+</span></button>
+        <div class="acc-body"><div class="acc-body-inner">
+          <div class="lbl">Objetivo del cargo</div><p>Fabricar productos metalúrgicos cumpliendo estándares de calidad y seguridad.</p>
+          <div class="lbl">Funciones</div><ul><li>Organizar el proceso de producción</li><li>Supervisar corte y soldadura</li><li>Verificar el uso correcto de materiales</li><li>Cumplir con los tiempos de entrega</li><li>Mantener maquinaria y herramientas en buen estado</li><li>Controlar la calidad del producto</li></ul>
+          <div class="lbl">Perfil</div><p>Técnico en Soldadura, Mecánica o Metalmecánica.</p>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span>Área de Ventas y Marketing</span><span class="plus">+</span></button>
+        <div class="acc-body"><div class="acc-body-inner">
+          <div class="lbl">Objetivo del cargo</div><p>Incrementar las ventas y captar nuevos clientes.</p>
+          <div class="lbl">Funciones</div><ul><li>Buscar clientes potenciales</li><li>Elaborar cotizaciones</li><li>Promocionar los servicios de la empresa</li><li>Brindar atención personalizada</li><li>Realizar seguimiento postventa</li><li>Analizar el mercado y la competencia</li></ul>
+          <div class="lbl">Perfil</div><p>Experiencia en ventas y atención al cliente.</p>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span>Área de Seguridad y Calidad</span><span class="plus">+</span></button>
+        <div class="acc-body"><div class="acc-body-inner">
+          <div class="lbl">Objetivo del cargo</div><p>Garantizar la seguridad de los trabajadores y la calidad de los productos.</p>
+          <div class="lbl">Funciones</div><ul><li>Supervisar el uso de equipos de protección personal</li><li>Prevenir accidentes laborales</li><li>Inspeccionar los productos terminados</li><li>Verificar el cumplimiento de normas de seguridad</li><li>Capacitar al personal en seguridad industrial</li><li>Proponer acciones de mejora continua</li></ul>
+          <div class="lbl">Perfil</div><p>Profesional o técnico con conocimientos en Seguridad y Salud en el Trabajo y Control de Calidad.</p>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="doc-text" style="margin-top:26px;">
+      <h3>Políticas generales</h3>
+      <ul>
+        <li>Cumplir con el horario establecido</li>
+        <li>Respetar las funciones asignadas</li>
+        <li>Utilizar correctamente los equipos de protección personal</li>
+        <li>Mantener orden y limpieza en el área de trabajo</li>
+        <li>Cuidar las herramientas y maquinaria</li>
+        <li>Trabajar con responsabilidad y ética</li>
+        <li>Brindar un servicio de calidad al cliente</li>
+      </ul>
+      <h3>Beneficios del MOF</h3>
+      <ul>
+        <li>Organiza el trabajo dentro de la empresa</li>
+        <li>Evita la duplicidad de funciones</li>
+        <li>Mejora la coordinación entre áreas</li>
+        <li>Facilita la capacitación y evaluación del personal</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 03 ROF -->
+  <div class="subpage" id="sub-rof">
+    <div class="doc-text">
+      <h3 style="margin-top:0;">Concepto del ROF</h3>
+      <p>El Reglamento de Organización y Funciones (ROF) es un documento que establece la estructura interna de la empresa, define las áreas, cargos, funciones y responsabilidades de cada trabajador. Su finalidad es evitar desorden, mejorar la comunicación y lograr que cada área cumpla sus objetivos dentro de la empresa.</p>
+
+      <h3>Objetivos del ROF</h3>
+      <ul>
+        <li>Organizar correctamente las actividades de la empresa</li>
+        <li>Determinar responsabilidades de cada trabajador</li>
+        <li>Mejorar la eficiencia y productividad</li>
+        <li>Facilitar la toma de decisiones</li>
+        <li>Establecer una línea de autoridad y comunicación</li>
+      </ul>
+    </div>
+
+    <h3 style="font-size:16px;color:var(--accent-2);margin:32px 0 14px;letter-spacing:0.03em;">Funciones de las áreas</h3>
+    <div class="accordion" id="acc-rof">
+      <div class="acc-item open">
+        <button class="acc-head"><span>Gerencia General</span><span class="plus">+</span></button>
+        <div class="acc-body"><div class="acc-body-inner">
+          <div class="lbl">Responsabilidad principal</div><p>Dirigir y controlar el funcionamiento de toda la empresa.</p>
+          <div class="lbl">Funciones</div><ul><li>Planificar objetivos empresariales</li><li>Tomar decisiones importantes</li><li>Supervisar las áreas</li><li>Representar legalmente a la empresa</li><li>Evaluar resultados</li></ul>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span>Área Administrativa y Financiera</span><span class="plus">+</span></button>
+        <div class="acc-body"><div class="acc-body-inner">
+          <div class="lbl">Responsabilidad principal</div><p>Controlar los recursos económicos y administrativos.</p>
+          <div class="lbl">Funciones</div><ul><li>Registrar ingresos y gastos</li><li>Realizar pagos a proveedores</li><li>Controlar presupuestos</li><li>Gestionar documentos</li><li>Coordinar compras</li></ul>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span>Área de Producción</span><span class="plus">+</span></button>
+        <div class="acc-body"><div class="acc-body-inner">
+          <div class="lbl">Responsabilidad principal</div><p>Transformar la materia prima en productos terminados.</p>
+          <div class="lbl">Funciones</div><ul><li>Organizar la fabricación</li><li>Supervisar corte y soldadura</li><li>Controlar tiempos de producción</li><li>Verificar el uso correcto de materiales</li><li>Mantener equipos y herramientas</li></ul>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span>Área de Ventas y Marketing</span><span class="plus">+</span></button>
+        <div class="acc-body"><div class="acc-body-inner">
+          <div class="lbl">Responsabilidad principal</div><p>Aumentar clientes y generar ingresos.</p>
+          <div class="lbl">Funciones</div><ul><li>Buscar nuevos clientes</li><li>Elaborar cotizaciones</li><li>Promocionar servicios</li><li>Atender consultas</li><li>Mantener relación con clientes</li></ul>
+        </div></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span>Área de Seguridad y Calidad</span><span class="plus">+</span></button>
+        <div class="acc-body"><div class="acc-body-inner">
+          <div class="lbl">Responsabilidad principal</div><p>Garantizar trabajos seguros y productos de calidad.</p>
+          <div class="lbl">Funciones</div><ul><li>Supervisar el uso de equipos de protección</li><li>Prevenir accidentes laborales</li><li>Inspeccionar productos terminados</li><li>Verificar normas de seguridad</li><li>Proponer mejoras</li></ul>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="doc-text" style="margin-top:26px;">
+      <h3>Normas generales de la empresa</h3>
+      <ul>
+        <li>Cumplir horarios establecidos</li>
+        <li>Respetar las funciones asignadas</li>
+        <li>Utilizar equipos de protección personal</li>
+        <li>Mantener orden y limpieza</li>
+        <li>Trabajar en equipo</li>
+        <li>Cuidar máquinas y materiales</li>
+      </ul>
+      <h3>Comunicación interna</h3>
+      <p><b>Vertical:</b> Gerente → trabajadores.</p>
+      <p><b>Horizontal:</b> Entre áreas, para coordinar actividades. Esto permite evitar errores y mejorar la producción.</p>
+      <h3>Importancia del ROF en Metalurgia Andina</h3>
+      <p>El ROF permite que la empresa funcione de manera ordenada, porque cada trabajador conoce qué debe hacer, quién supervisa su trabajo y cómo debe realizar sus actividades. También ayuda a mejorar la productividad, reducir problemas internos y brindar un mejor servicio al cliente.</p>
+      <p style="border-left:2px solid var(--accent);padding-left:16px;color:var(--text-dim);font-style:normal;">"El Reglamento de Organización y Funciones de METALURGIA ANDINA S.A.C. es una herramienta que permite organizar la empresa, asignando funciones y responsabilidades a cada área. Gracias a este reglamento se logra una mejor coordinación, seguridad y eficiencia en las operaciones."</p>
+    </div>
+  </div>
+
+  <!-- 04 Plan Estratégico -->
+  <div class="subpage" id="sub-plan">
+    <div class="doc-text">
+      <p>El Plan Estratégico establece la misión, visión, objetivos, metas y estrategias para el crecimiento y posicionamiento de METALURGIA ANDINA S.A.C. en el mercado metalúrgico, presentado a continuación en los cuadros oficiales del documento.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table class="cuadro">
+        <caption>Cuadro 1 — Plan Estratégico Metalurgia Andina S.A.C.</caption>
+        <tbody>
+          <tr><th class="col-narrow">Misión</th><td>Ofrecer soluciones metalúrgicas de alta calidad, satisfaciendo las necesidades de los clientes mediante productos confiables y un servicio eficiente.</td></tr>
+          <tr><th class="col-narrow">Visión</th><td>Ser una empresa líder y reconocida en Arequipa y el sur del Perú por la calidad de sus productos y la excelencia en el servicio.</td></tr>
+          <tr><th class="col-narrow">Objetivos</th><td>Incrementar la participación en el mercado, optimizar los procesos de producción y ampliar la cartera de clientes.</td></tr>
+          <tr><th class="col-narrow">Estrategia comercial</th><td>Implementar campañas de publicidad, fortalecer la presencia en redes sociales y brindar atención personalizada a los clientes.</td></tr>
+          <tr><th class="col-narrow">Estrategia productiva</th><td>Mejorar los procesos de fabricación, garantizar altos estándares de calidad y reducir los desperdicios de materiales.</td></tr>
+          <tr><th class="col-narrow">Crecimiento</th><td>Establecer alianzas estratégicas con empresas del sector e invertir en maquinaria moderna para aumentar la capacidad productiva.</td></tr>
+          <tr><th class="col-narrow">Innovación</th><td>Incorporar nuevas técnicas de fabricación y mejorar continuamente los procesos productivos.</td></tr>
+          <tr><th class="col-narrow">Responsabilidad ambiental</th><td>Promover el reciclaje de materiales, reducir la generación de residuos y fomentar prácticas sostenibles en la producción.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap">
+      <table class="cuadro">
+        <caption>Cuadro 2 — Análisis FODA</caption>
+        <tbody>
+          <tr>
+            <td class="foda-f"><b class="foda-lbl">Fortalezas</b>Personal capacitado, buena ubicación, productos de calidad.</td>
+            <td class="foda-o"><b class="foda-lbl">Oportunidades</b>Mayor demanda de productos metalúrgicos y captación de nuevos clientes empresariales.</td>
+          </tr>
+          <tr>
+            <td class="foda-d"><b class="foda-lbl">Debilidades</b>Empresa nueva en el mercado, alta inversión inicial, marca poco conocida.</td>
+            <td class="foda-a"><b class="foda-lbl">Amenazas</b>Alta competencia en el sector metalúrgico, variación en el precio de las materias primas, cambios económicos que afectan la demanda.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 05 Cuadro de Procesos Productivos -->
+  <div class="subpage" id="sub-proceso">
+    <div class="doc-text"><p>Diagrama del flujo de procesos productivos de METALURGIA ANDINA S.A.C., desde la recepción de materia prima hasta la entrega del producto terminado.</p></div>
+    <div class="process-img-wrap">
+      <img src="assets/img/proceso-productivo.jpg" alt="Cuadro de procesos productivos de Metalurgia Andina S.A.C.">
+    </div>
+  </div>
+
+  
+  <div class="hazard thin"></div>
+  <div class="module-footer">
+    <div class="mf-row">
+      <div class="mf-brand">
+        <div class="mini-logo"><img src="assets/img/logo.png" alt="Logo Instituto José Pardo"></div>
+        <div class="txt"><b>Instituto de Educación Superior Tecnológico Público José Pardo</b><br>Metalurgia Andina S.A.C. — Proyecto formativo, Carrera de Metalurgia</div>
+      </div>
+      <div class="mf-actions">
+        <div class="share-row"><span>Compartir</span>
+          <a class="share-btn" href="mailto:?subject=Metalurgia%20Andina%20S.A.C." title="Compartir por correo"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2.4V17h16V7.4l-8 5.6-8-5.6zm.8-.4L12 12l7.2-5H4.8z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener" title="Compartir en Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.5H16l.5-3.3h-3V8.1c0-1 .3-1.6 1.7-1.6H16.6V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.6H7.6v3.3h2.5V22h3.4z"/></svg></a>
+          <a class="share-btn" href="https://twitter.com/intent/tweet?text=Metalurgia%20Andina%20S.A.C." target="_blank" rel="noopener" title="Compartir en X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 3H22l-7.2 8.2L23 21h-6.6l-5.2-6.4L5 21H1.9l7.7-8.8L1 3h6.7l4.7 5.9L18.9 3zm-1.1 16h1.7L7.3 5H5.5l12.3 14z"/></svg></a>
+        </div>
+        <button class="back-top" data-goto="inicio">Volver al inicio ↑</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============ CONVENIOS ============ -->
+<section class="page" id="page-convenios">
+  <div class="eyebrow">Módulo 04</div>
+  <h1 class="page-title">Convenios y Alianzas</h1>
+
+  <div class="module-banner">
+    <div>
+      <p class="lede" style="font-size:15.5px;">Alianzas estratégicas que fortalecen la cadena de suministro y la competitividad de la empresa.</p>
+    </div>
+    <div class="mb-img"><img src="assets/img/illustrations/convenios.svg" alt="Convenios y alianzas Metalurgia Andina"></div>
+  </div>
+
+  <div class="doc-text">
+    <p>Con el objetivo de fortalecer su posición en el mercado y ofrecer productos y servicios metalúrgicos de alta calidad, METALURGIA ANDINA S.A.C. establecerá convenios y alianzas estratégicas con empresas proveedoras, instituciones educativas, entidades financieras y organizaciones vinculadas al sector metalúrgico, minero e industrial. Estas alianzas permitirán garantizar el abastecimiento de materias primas, mejorar la competitividad de la empresa, incorporar nuevas tecnologías y generar mayores oportunidades de crecimiento tanto a nivel regional como nacional.</p>
+
+    <h3>Proveedores de acero e insumos</h3>
+    <p>Uno de los principales convenios estará orientado a la relación con proveedores certificados de acero, perfiles estructurales, planchas, tubos, electrodos y otros insumos metalúrgicos, asegurando el suministro continuo de materiales de alta calidad que cumplan con las normas técnicas nacionales e internacionales. Gracias a estas alianzas, la empresa podrá fabricar productos resistentes, seguros y confiables para sus clientes.</p>
+
+    <h3>Maquinaria y equipos de soldadura</h3>
+    <p>Asimismo, se establecerán acuerdos comerciales con empresas distribuidoras de maquinaria, herramientas industriales y equipos de soldadura, con el fin de contar con tecnología moderna, mantenimiento especializado y asistencia técnica permanente que permita mejorar la productividad y reducir los tiempos de fabricación.</p>
+
+    <h3>Constructoras e industrias</h3>
+    <p>La empresa también buscará desarrollar alianzas con empresas constructoras, compañías mineras e industrias manufactureras, con el propósito de participar en proyectos de infraestructura, mantenimiento industrial y fabricación de estructuras metálicas, ampliando así su cartera de clientes y consolidando relaciones comerciales a largo plazo.</p>
+
+    <h3>Comercialización</h3>
+    <p>Con el objetivo de fortalecer su posicionamiento comercial, se promoverán convenios con ferreterías industriales, distribuidores de materiales de construcción y plataformas digitales, permitiendo ampliar los canales de comercialización y facilitar el acceso de los clientes a los productos y servicios ofrecidos por la empresa.</p>
+
+    <h3>Entidades financieras</h3>
+    <p>METALURGIA ANDINA S.A.C. establecerá además convenios con entidades financieras para acceder a créditos empresariales, financiamiento para la adquisición de maquinaria y capital de trabajo, así como brindar a los clientes diferentes alternativas de pago mediante transferencias, tarjetas de crédito, débito y financiamiento cuando sea necesario.</p>
+
+    <h3>Instituciones educativas</h3>
+    <p>Como parte de su compromiso con la formación y el desarrollo del talento humano, la empresa impulsará alianzas con instituciones educativas como SENATI, el Instituto de Educación Superior Tecnológico Público José Pardo y la Universidad Nacional de San Agustín de Arequipa (UNSA). Estos convenios permitirán desarrollar programas de capacitación, prácticas preprofesionales, pasantías y actualización tecnológica para fortalecer las competencias del personal.</p>
+
+    <h3>Certificación y control de calidad</h3>
+    <p>Asimismo, se promoverán alianzas con organismos especializados en certificación y control de calidad, como INACAL, SGS Perú y Bureau Veritas, con el propósito de verificar la calidad de los materiales, garantizar el cumplimiento de las normas técnicas y fortalecer la confianza de los clientes en los productos fabricados por la empresa.</p>
+
+    <h3>Gremios y asociaciones</h3>
+    <p>Finalmente, METALURGIA ANDINA S.A.C. buscará establecer relaciones estratégicas con la Cámara de Comercio e Industria de Arequipa, la Sociedad Nacional de Industrias (SNI) y asociaciones del sector metalmecánico, participando en ferias industriales, ruedas de negocios, congresos y eventos especializados que favorezcan el intercambio de conocimientos, la generación de oportunidades comerciales y la expansión de la empresa hacia nuevos mercados.</p>
+
+    <p>A través de estos convenios y alianzas estratégicas, METALURGIA ANDINA S.A.C. fortalecerá su cadena de suministro, incrementará su competitividad, mejorará la calidad de sus productos y servicios, impulsará la innovación tecnológica y consolidará una posición sólida dentro del sector metalúrgico peruano.</p>
+  </div>
+
+  <div class="table-wrap">
+    <table class="cuadro">
+      <caption>Cuadro — Convenios y alianzas</caption>
+      <thead><tr><th class="col-narrow">Tipo de convenio</th><th>Entidades relacionadas</th></tr></thead>
+      <tbody>
+        <tr><td>Proveedores de acero e insumos</td><td>Empresas certificadas de acero, perfiles, planchas, tubos y electrodos</td></tr>
+        <tr><td>Maquinaria y soldadura</td><td>Distribuidoras de maquinaria, herramientas y equipos de soldadura</td></tr>
+        <tr><td>Constructoras e industrias</td><td>Constructoras, compañías mineras e industrias manufactureras</td></tr>
+        <tr><td>Comercialización</td><td>Ferreterías industriales, distribuidores y plataformas digitales</td></tr>
+        <tr><td>Entidades financieras</td><td>Créditos empresariales y financiamiento de maquinaria</td></tr>
+        <tr><td>Instituciones educativas</td><td>SENATI, Instituto José Pardo, UNSA</td></tr>
+        <tr><td>Certificación y calidad</td><td>INACAL, SGS Perú, Bureau Veritas</td></tr>
+        <tr><td>Gremios y asociaciones</td><td>Cámara de Comercio de Arequipa, SNI, asociaciones metalmecánicas</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  
+  <div class="hazard thin"></div>
+  <div class="module-footer">
+    <div class="mf-row">
+      <div class="mf-brand">
+        <div class="mini-logo"><img src="assets/img/logo.png" alt="Logo Instituto José Pardo"></div>
+        <div class="txt"><b>Instituto de Educación Superior Tecnológico Público José Pardo</b><br>Metalurgia Andina S.A.C. — Proyecto formativo, Carrera de Metalurgia</div>
+      </div>
+      <div class="mf-actions">
+        <div class="share-row"><span>Compartir</span>
+          <a class="share-btn" href="mailto:?subject=Metalurgia%20Andina%20S.A.C." title="Compartir por correo"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2.4V17h16V7.4l-8 5.6-8-5.6zm.8-.4L12 12l7.2-5H4.8z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener" title="Compartir en Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.5H16l.5-3.3h-3V8.1c0-1 .3-1.6 1.7-1.6H16.6V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.6H7.6v3.3h2.5V22h3.4z"/></svg></a>
+          <a class="share-btn" href="https://twitter.com/intent/tweet?text=Metalurgia%20Andina%20S.A.C." target="_blank" rel="noopener" title="Compartir en X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 3H22l-7.2 8.2L23 21h-6.6l-5.2-6.4L5 21H1.9l7.7-8.8L1 3h6.7l4.7 5.9L18.9 3zm-1.1 16h1.7L7.3 5H5.5l12.3 14z"/></svg></a>
+        </div>
+        <button class="back-top" data-goto="inicio">Volver al inicio ↑</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============ CONTACTOS ============ -->
+<section class="page" id="page-contactos">
+  <div class="eyebrow">Módulo 05</div>
+  <h1 class="page-title">Contactos</h1>
+
+  <div class="module-banner">
+    <div>
+      <p class="lede" style="font-size:15.5px;">Una red de proveedores, entidades y aliados estratégicos que respaldan la operación de la empresa.</p>
+    </div>
+    <div class="mb-img"><img src="assets/img/illustrations/contactos.svg" alt="Contactos Metalurgia Andina"></div>
+  </div>
+
+  <div class="doc-text">
+    <p>Para garantizar el adecuado funcionamiento de METALURGIA ANDINA S.A.C., se establecerán relaciones comerciales con proveedores de acero, empresas de maquinaria, distribuidores de insumos industriales, entidades financieras y organizaciones vinculadas al sector metalúrgico. Estas alianzas asegurarán el abastecimiento oportuno de materia prima, el mantenimiento de los equipos y la continuidad de las operaciones.</p>
+
+    <p>La empresa mantendrá contacto permanente con proveedores nacionales especializados en la comercialización de acero estructural, planchas, perfiles, tubos, electrodos, pinturas industriales y demás materiales necesarios para la fabricación de estructuras metálicas. Esto permitirá garantizar la calidad de los productos y cumplir con las especificaciones técnicas de los clientes.</p>
+
+    <p>Asimismo, se establecerán relaciones comerciales con empresas proveedoras de maquinaria y herramientas industriales, facilitando la adquisición de equipos modernos, repuestos y servicios de mantenimiento preventivo y correctivo para optimizar la producción.</p>
+
+    <p>Como parte del compromiso con la calidad, METALURGIA ANDINA S.A.C. mantendrá vínculos con laboratorios y organismos de certificación que permitan verificar la calidad de los materiales utilizados y asegurar que los procesos de fabricación cumplan con las normas técnicas nacionales e internacionales.</p>
+
+    <p>La empresa también establecerá contacto con entidades financieras para acceder a servicios bancarios, financiamiento de proyectos, líneas de crédito y soluciones de pago que favorezcan el crecimiento y la estabilidad económica de la organización.</p>
+
+    <p>Además, se mantendrán relaciones con empresas de transporte y logística para garantizar el traslado seguro y oportuno de materias primas, maquinaria y productos terminados hacia los clientes.</p>
+
+    <p>Finalmente, la empresa fortalecerá su presencia en el mercado mediante la participación en cámaras de comercio, asociaciones industriales, ferias metalúrgicas, ruedas de negocios y plataformas digitales, permitiendo ampliar su red de contactos, generar nuevas oportunidades comerciales y consolidar alianzas estratégicas.</p>
+  </div>
+
+  <div class="table-wrap">
+    <table class="cuadro">
+      <caption>Cuadro — Directorio de contactos</caption>
+      <thead><tr><th class="col-narrow">Categoría</th><th>Contactos</th></tr></thead>
+      <tbody>
+        <tr><td>Acero y materiales industriales</td><td>Aceros Arequipa, SIDERPERÚ, Ferreyros, Comercial del Acero S.A., Soldexa</td></tr>
+        <tr><td>Maquinaria y equipos</td><td>Ferreyros, Modasa, Lincoln Electric, ESAB, Bosch Professional</td></tr>
+        <tr><td>Sector metalúrgico</td><td>FAMESA, Industrias Metálicas JRM, Metalpren, Tecniflow Perú</td></tr>
+        <tr><td>Certificación y normalización</td><td>INACAL, SGS Perú, Bureau Veritas Perú</td></tr>
+        <tr><td>Logística y transporte</td><td>DHL Express, Shalom Empresarial, Olva Courier, Cruz del Sur Cargo</td></tr>
+        <tr><td>Entidades financieras</td><td>BCP, BBVA Perú, Interbank, Scotiabank Perú</td></tr>
+        <tr><td>Organizaciones empresariales</td><td>Cámara de Comercio de Arequipa, SNI, CAPECO</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  
+  <div class="hazard thin"></div>
+  <div class="module-footer">
+    <div class="mf-row">
+      <div class="mf-brand">
+        <div class="mini-logo"><img src="assets/img/logo.png" alt="Logo Instituto José Pardo"></div>
+        <div class="txt"><b>Instituto de Educación Superior Tecnológico Público José Pardo</b><br>Metalurgia Andina S.A.C. — Proyecto formativo, Carrera de Metalurgia</div>
+      </div>
+      <div class="mf-actions">
+        <div class="share-row"><span>Compartir</span>
+          <a class="share-btn" href="mailto:?subject=Metalurgia%20Andina%20S.A.C." title="Compartir por correo"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2.4V17h16V7.4l-8 5.6-8-5.6zm.8-.4L12 12l7.2-5H4.8z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener" title="Compartir en Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.5H16l.5-3.3h-3V8.1c0-1 .3-1.6 1.7-1.6H16.6V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.6H7.6v3.3h2.5V22h3.4z"/></svg></a>
+          <a class="share-btn" href="https://twitter.com/intent/tweet?text=Metalurgia%20Andina%20S.A.C." target="_blank" rel="noopener" title="Compartir en X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 3H22l-7.2 8.2L23 21h-6.6l-5.2-6.4L5 21H1.9l7.7-8.8L1 3h6.7l4.7 5.9L18.9 3zm-1.1 16h1.7L7.3 5H5.5l12.3 14z"/></svg></a>
+        </div>
+        <button class="back-top" data-goto="inicio">Volver al inicio ↑</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+</main>
+
+<!-- ============ SITE FOOTER ============ -->
+<div class="hazard"></div>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h5>Metalurgia Andina S.A.C.</h5>
+        <p>Fabricación, diseño, comercialización e instalación de estructuras y piezas metálicas para los sectores de minería, construcción e industria en Arequipa y el sur del Perú.</p>
+      </div>
+      <div>
+        <h5>Navegación</h5>
+        <ul>
+          <li><button data-goto="inicio">Página Principal</button></li>
+          <li><button data-goto="productos">Nuestros Productos</button></li>
+          <li><button data-goto="servicios">Nuestros Servicios</button></li>
+          <li><button data-goto="organizacion">Nuestra Organización</button></li>
+          <li><button data-goto="convenios">Convenios y Alianzas</button></li>
+          <li><button data-goto="contactos">Contactos</button></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Proyecto académico</h5>
+        <div class="foot-credits">
+          Instituto de Educación Superior Tecnológico Público José Pardo<br>
+          Unidad didáctica: Organización y Construcción de Empresas<br>
+          Carrera: Metalurgia — Semestre V<br>
+          Docente: Victor Rojas<br><br>
+          Integrantes: Huayllani Taipe Alejandra · Limaco Caceres Carlos · Orihuela Quispe Sharismel · Solorzano Reyes George · Montesinos Velasquez Renzo
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 Metalurgia Andina S.A.C. — Proyecto formativo, sin fines comerciales.</div>
+      <div class="share-row"><span>Compartir</span>
+        <a class="share-btn" href="mailto:?subject=Metalurgia%20Andina%20S.A.C." title="Correo"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2.4V17h16V7.4l-8 5.6-8-5.6zm.8-.4L12 12l7.2-5H4.8z"/></svg></a>
+        <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.5H16l.5-3.3h-3V8.1c0-1 .3-1.6 1.7-1.6H16.6V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.6H7.6v3.3h2.5V22h3.4z"/></svg></a>
+        <a class="share-btn" href="https://twitter.com/intent/tweet?text=Metalurgia%20Andina%20S.A.C." target="_blank" rel="noopener" title="X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 3H22l-7.2 8.2L23 21h-6.6l-5.2-6.4L5 21H1.9l7.7-8.8L1 3h6.7l4.7 5.9L18.9 3zm-1.1 16h1.7L7.3 5H5.5l12.3 14z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- GSAP + ScrollTrigger (efecto parallax) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

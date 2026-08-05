@@ -1,0 +1,50 @@
+<svg viewBox="0 0 700 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF3E4"/>
+      <stop offset="100%" stop-color="#EFDBB8"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="500" fill="url(#skyC)"/>
+  <rect x="0" y="430" width="700" height="70" fill="#E7D3AC"/>
+
+  <!-- table -->
+  <rect x="120" y="360" width="460" height="16" rx="2" fill="#8F5A22"/>
+  <rect x="150" y="376" width="14" height="54" fill="#6B5D48"/>
+  <rect x="530" y="376" width="14" height="54" fill="#6B5D48"/>
+
+  <!-- clipboard -->
+  <g>
+    <rect x="230" y="190" width="150" height="190" rx="10" fill="#FFFFFF" stroke="#BE7530" stroke-width="4"/>
+    <rect x="275" y="180" width="60" height="22" rx="6" fill="#8F5A22"/>
+    <line x1="252" y1="235" x2="358" y2="235" stroke="#E7D3AC" stroke-width="6"/>
+    <line x1="252" y1="265" x2="358" y2="265" stroke="#E7D3AC" stroke-width="6"/>
+    <line x1="252" y1="295" x2="330" y2="295" stroke="#E7D3AC" stroke-width="6"/>
+    <path d="M260 330 l14 14 l26 -30" stroke="#5C8A63" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- gear -->
+  <g transform="translate(460,300)" fill="#C98A44">
+    <circle r="46" fill="none" stroke="#8F5A22" stroke-width="10"/>
+    <circle r="16" fill="#8F5A22"/>
+    <g stroke="#8F5A22" stroke-width="10">
+      <line x1="0" y1="-46" x2="0" y2="-64"/>
+      <line x1="0" y1="46" x2="0" y2="64"/>
+      <line x1="-46" y1="0" x2="-64" y2="0"/>
+      <line x1="46" y1="0" x2="64" y2="0"/>
+      <line x1="-33" y1="-33" x2="-46" y2="-46"/>
+      <line x1="33" y1="33" x2="46" y2="46"/>
+      <line x1="-33" y1="33" x2="-46" y2="46"/>
+      <line x1="33" y1="-33" x2="46" y2="-46"/>
+    </g>
+  </g>
+
+  <!-- caliper -->
+  <g transform="translate(120,300) rotate(-20)" stroke="#33291C" stroke-width="6" fill="none" stroke-linecap="round">
+    <line x1="0" y1="0" x2="90" y2="0"/>
+    <line x1="0" y1="0" x2="14" y2="-38"/>
+    <line x1="90" y1="0" x2="76" y2="-38"/>
+    <line x1="30" y1="0" x2="30" y2="18"/>
+    <line x1="60" y1="0" x2="60" y2="18"/>
+  </g>
+</svg>
